@@ -1,0 +1,5 @@
+url=jdbc:mysql://localhost:3306/taller_db
+user=TU_USUARIO
+password=TU_CLAVE
+#ui= desktop | console
+ui=desktop
